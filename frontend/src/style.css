@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #f0f2f5;
+  color: #303133;
+}
+
+:root {
+  --primary: #409eff;
+  --sidebar-bg: #1d2b3a;
+  --sidebar-active: #409eff;
+}
+
+.page-container {
+  padding: 20px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.stat-card .value {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 8px 0;
+}
+
+.stat-card .label {
+  color: #909399;
+  font-size: 14px;
+}
+
+.score-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.score-excellent { background: #e1f3d8; color: #67c23a; }
+.score-good { background: #d9ecff; color: #409eff; }
+.score-pass { background: #fdf6ec; color: #e6a23c; }
+.score-fail { background: #fef0f0; color: #f56c6c; }
+
+.login-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-card {
+  width: 420px;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-title h1 {
+  font-size: 22px;
+  color: #303133;
+  margin-bottom: 8px;
+}
+
+.login-title p {
+  color: #909399;
+  font-size: 13px;
+}
+
+.chart-box {
+  height: 350px;
+  width: 100%;
+}
+
+.eval-section {
+  margin-bottom: 16px;
+}
+
+.eval-section h4 {
+  margin-bottom: 8px;
+  color: #606266;
+}
+
+.eval-section p {
+  line-height: 1.8;
+  white-space: pre-wrap;
+  color: #303133;
+}
+
+.code-preview {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 16px;
+  border-radius: 8px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  max-height: 400px;
+  overflow: auto;
+  white-space: pre-wrap;
+}
